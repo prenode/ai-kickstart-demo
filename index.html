@@ -259,9 +259,9 @@ function panelCTA(){
    <p>Sie schicken einen Datenauszug einer Baureihe, die mehrfach im Feld steht: zwei bis vier Wochen, roh, plus ein paar bekannte Störungen mit Datum.</p></div>
   <div class="box"><h5>B — Ihre Maschinendoku beantwortet Servicefragen</h5>
    <p>Sie schicken Ihr Betriebs- oder Servicehandbuch als PDF und fünf bis zehn typische Fragen aus dem Service. Ganz ohne Maschinendaten.</p></div></div>
-  <div class="ctabar"><div><b>Termin anfragen</b>Wir melden uns innerhalb eines Werktags mit einem Terminvorschlag und der Materialliste. Fünf Plätze im September — danach führen wir eine Warteliste.
+  <div class="ctabar"><div><b>Termin anfragen</b>Sie bekommen von uns zuerst die Materialliste — welche Daten wir brauchen und in welcher Form. Sobald das Material da ist, vereinbaren wir gemeinsam den Termin. Fünf Plätze im September, danach führen wir eine Warteliste.
   <div class="mailsub">Öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an kontakt@prenode.de</div></div>
-  <a class="mail" href="mailto:kontakt@prenode.de?subject=${subj}">Termin vereinbaren</a></div>`;}
+  <a class="mail" href="mailto:kontakt@prenode.de?subject=${subj}&body=${body}">Termin vereinbaren</a></div>`;}
 function waves(){const g=Math.max(...D.raw_ok.map(Math.abs),...D.raw_bad.map(Math.abs));
  const mk=(d,c,col,t,s)=>{const w=760,h=210;let p='';
   d.forEach((v,i)=>{p+=(i?'L':'M')+(i/(d.length-1)*w).toFixed(1)+','+(h/2-v/g*h*0.44).toFixed(1);});
